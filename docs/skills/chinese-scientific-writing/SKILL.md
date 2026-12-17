@@ -16,12 +16,12 @@ description: 起草、修订和审阅中文理工科期刊论文或学位论文�
 
 | 期刊 | 可查实例 |
 |---|---|
-| [自动化学报](references/aas.md) | 研究贡献、理论与学习算法 |
-| [机械工程学报](references/jme.md) | 模型分层验证、试验误差 |
-| [控制理论与应用](references/cta.md) | 证明、触发间隔、秩条件 |
-| [控制与决策](references/control-and-decision.md) | 博弈、选解、消融与排名 |
-| [汽车工程](references/automotive-engineering.md) | 车辆工况、座椅与乘员评价 |
-| [振动与冲击](references/jvs.md) | 脉冲、频谱、悬架与隔振效果 |
+| [自动化学报](references/自动化学报.md) | 研究贡献、理论与学习算法 |
+| [机械工程学报](references/机械工程学报.md) | 模型分层验证、试验误差 |
+| [控制理论与应用](references/控制理论与应用.md) | 证明、触发间隔、秩条件 |
+| [控制与决策](references/控制与决策.md) | 博弈、选解、消融与排名 |
+| [汽车工程](references/汽车工程.md) | 车辆工况、座椅与乘员评价 |
+| [振动与冲击](references/振动与冲击.md) | 脉冲、频谱、悬架与隔振效果 |
 
 投稿格式先核对当前作者指南和模板。借用其他期刊的分析方法时保留目标刊格式。批量学习范文时读[样本与适用范围](references/sources.md)，只提取可迁移的写法，不触发逐篇精读入库。
 

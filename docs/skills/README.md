@@ -2,7 +2,7 @@
 
 | 任务 | 入口 | 交付 |
 |---|---|---|
-| 精读指定文献、分析理论与研究启发 | [paper-deep-reading](paper-deep-reading/SKILL.md) | 按六项速览、四层二十项框架整理，完整笔记按原流程存入 paper-reading |
+| 精读指定文献、分析理论与研究启发 | [paper-deep-reading](paper-deep-reading/SKILL.md) | 按六项速览、四层二十项框架整理，完整笔记按原流程存入 paper-reading-summary |
 | 起草、审稿、公式核查、仿真与绘图、学习期刊范文 | [chinese-scientific-writing](chinese-scientific-writing/SKILL.md) | 按任务交付文稿、审阅意见、计算结果或写作规范 |
 
 二者可单独使用。若需要先精读再写作，引用前按原题和 DOI 返回原文核查。批量范文学习只更新可复用的写作经验，不将样本逐篇入库。原始论文 PDF 留在仓库外。

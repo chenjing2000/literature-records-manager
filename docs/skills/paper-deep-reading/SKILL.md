@@ -1,6 +1,6 @@
 ---
 name: paper-deep-reading
-description: 按核心逻辑速览及读懂、理解、审视、创造四个层次的20项框架精读学术论文，提取可定位的证据、解释研究机制与假设、评价创新性并形成研究启发。用于用户提供论文PDF、全文、DOI或链接并要求系统精读、逐篇研究笔记或按完整框架提取综述素材时，尤其适用于控制科学与工程、强化学习及工程技术研究。默认完成全文精读后，将完整中文 Markdown 按英文元数据、目录与标签规范自动查重并存入 paper-reading GitHub 仓库。
+description: 按核心逻辑速览及读懂、理解、审视、创造四个层次的20项框架精读学术论文，提取可定位的证据、解释研究机制与假设、评价创新性并形成研究启发。用于用户提供论文PDF、全文、DOI或链接并要求系统精读、逐篇研究笔记或按完整框架提取综述素材时，尤其适用于控制科学与工程、强化学习及工程技术研究。默认完成全文精读后，将完整中文 Markdown 按英文元数据、目录与标签规范自动查重并存入 paper-reading-summary GitHub 仓库。
 ---
 
 # 学术文献精读
@@ -184,7 +184,7 @@ description: 按核心逻辑速览及读懂、理解、审视、创造四个层�
 
 ## Markdown 输出与 GitHub 入库
 
-用户要求只读或不入库时，跳过提交。仅获得部分原文时，明确缺失范围，不将局部分析作为全文笔记入库或覆盖已有笔记。其余情况下，完成全文精读及上述检查后，将完整分析正文保存为单篇 UTF-8 Markdown 文件，并入库至 `https://github.com/chenjing2000/paper-reading.git`（仓库 `chenjing2000/paper-reading`，默认分支 main）。本 Skill 保存在 literature-records-manager 的 docs/skills/paper-deep-reading/ 中，不将论文笔记写入该仓库。
+用户要求只读或不入库时，跳过提交。仅获得部分原文时，明确缺失范围，不将局部分析作为全文笔记入库或覆盖已有笔记。其余情况下，完成全文精读及上述检查后，将完整分析正文保存为单篇 UTF-8 Markdown 文件，并入库至 `https://github.com/chenjing2000/paper-reading-summary.git`（仓库 `chenjing2000/paper-reading-summary`，默认分支 main）。本 Skill 保存在 literature-records-manager 的 docs/skills/paper-deep-reading/ 中，不将论文笔记写入该仓库。
 
 ### 文件命名与标签
 

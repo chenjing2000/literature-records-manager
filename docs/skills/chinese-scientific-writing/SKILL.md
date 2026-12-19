@@ -9,6 +9,8 @@ description: 起草、修订和审阅中文理工科期刊论文或学位论文�
 
 ## 按任务取用
 
+- 只对已有中英文科技论文进行语言精修或模板化表达审查，优先使用 academic-paper-refinement（仓库内见[入口](../academic-paper-refinement/SKILL.md)；独立部署时未安装该技能则沿用本技能的语言润色规则）；需要本技能进行综合内容修订时，先完成技术审查及作者确认，再按需调用语言精修。语言精修不等同于独立科学验证。
+
 - 起草、整合章节、综述、压缩或润色，读[写作与修订](references/writing.md)。
 - 审阅、核对推导、预审投稿或回复意见，读[审阅与数学核查](references/review.md)。
 - 设计或复核仿真、分析数据、生成图表，读[仿真与绘图](references/simulation.md)。

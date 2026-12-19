@@ -166,4 +166,4 @@ WOS 写 IF/JQ，不写 AAC；EndNote Journal Article 写 %3/%4/%#，保留 %= �
 
 ## 科研论文
 
-[文献精读、中文论文写作与审阅、仿真及绘图](docs/skills/README.md)
+[文献精读、中文论文写作与审阅、中英文科技论文语言精修、仿真及绘图](docs/skills/README.md)
